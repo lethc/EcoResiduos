@@ -1,0 +1,205 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.core.widget.NestedScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="20dp">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:gravity="center_vertical"
+            android:orientation="horizontal"
+            android:paddingBottom="8dp">
+
+            <com.edward00501.ecoresiduos.vistas.TachoView
+                android:id="@+id/dibujo"
+                android:layout_width="52dp"
+                android:layout_height="62dp" />
+
+            <LinearLayout
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="16dp"
+                android:layout_weight="1"
+                android:orientation="vertical">
+
+                <TextView
+                    android:id="@+id/tipo"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:accessibilityHeading="true"
+                    android:textAppearance="@style/Texto"
+                    android:textSize="18sp"
+                    tools:text="Papel y cartón" />
+
+                <TextView
+                    android:id="@+id/cantidad"
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:textAppearance="@style/Texto.Titulo"
+                    tools:text="12.5 kg" />
+            </LinearLayout>
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/fila_lugar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="124dp"
+                android:layout_height="wrap_content"
+                android:text="@string/detalle_lugar"
+                android:textAppearance="@style/Texto.Suave" />
+
+            <TextView
+                android:id="@+id/lugar"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/Texto" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/fila_fecha"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="124dp"
+                android:layout_height="wrap_content"
+                android:text="@string/detalle_fecha"
+                android:textAppearance="@style/Texto.Suave" />
+
+            <TextView
+                android:id="@+id/fecha"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/Texto" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/fila_trabajador"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="124dp"
+                android:layout_height="wrap_content"
+                android:text="@string/detalle_trabajador"
+                android:textAppearance="@style/Texto.Suave" />
+
+            <TextView
+                android:id="@+id/trabajador"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/Texto" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/fila_observaciones"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="124dp"
+                android:layout_height="wrap_content"
+                android:text="@string/detalle_observaciones"
+                android:textAppearance="@style/Texto.Suave" />
+
+            <TextView
+                android:id="@+id/observaciones"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/Texto" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/fila_envio"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="124dp"
+                android:layout_height="wrap_content"
+                android:text="@string/detalle_envio"
+                android:textAppearance="@style/Texto.Suave" />
+
+            <TextView
+                android:id="@+id/envio"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/Texto" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:id="@+id/fila_codigo"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:orientation="horizontal">
+
+            <TextView
+                android:layout_width="124dp"
+                android:layout_height="wrap_content"
+                android:text="@string/detalle_codigo"
+                android:textAppearance="@style/Texto.Suave" />
+
+            <TextView
+                android:id="@+id/codigo"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:textAppearance="@style/Texto"
+                android:textIsSelectable="true"
+                android:textSize="14sp" />
+        </LinearLayout>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="22dp"
+            android:orientation="horizontal">
+
+            <Button
+                android:id="@+id/eliminar"
+                style="@style/Boton.Peligro"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_weight="1"
+                android:text="@string/detalle_eliminar"
+                app:icon="@drawable/ic_borrar" />
+
+            <Button
+                android:id="@+id/editar"
+                style="@style/Boton"
+                android:layout_width="0dp"
+                android:layout_height="wrap_content"
+                android:layout_marginStart="10dp"
+                android:layout_weight="1"
+                android:text="@string/detalle_editar"
+                app:icon="@drawable/ic_editar" />
+        </LinearLayout>
+    </LinearLayout>
+</androidx.core.widget.NestedScrollView>

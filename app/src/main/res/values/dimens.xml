@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <dimen name="toque">48dp</dimen>
+    <dimen name="lado">20dp</dimen>
+    <dimen name="antes_grupo">8dp</dimen>
+    <dimen name="logo_tacho">21dp</dimen>
+</resources>

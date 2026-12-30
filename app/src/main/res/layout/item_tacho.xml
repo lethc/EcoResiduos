@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:layout_width="0dp"
+    android:layout_height="match_parent"
+    android:layout_margin="2dp"
+    android:layout_weight="1"
+    android:background="@drawable/tacho_fondo"
+    android:clickable="true"
+    android:focusable="true"
+    android:gravity="center_horizontal"
+    android:minHeight="96dp"
+    android:orientation="vertical"
+    android:paddingHorizontal="2dp"
+    android:paddingVertical="10dp">
+
+    <com.edward00501.ecoresiduos.vistas.TachoView
+        android:id="@+id/dibujo"
+        android:layout_width="48dp"
+        android:layout_height="64dp" />
+
+    <TextView
+        android:id="@+id/nombre"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="6dp"
+        android:gravity="center"
+        android:textAppearance="@style/Texto"
+        android:textSize="13sp"
+        app:lineHeight="17sp"
+        tools:text="@string/tipo_papel" />
+
+    <TextView
+        android:id="@+id/valor"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center"
+        android:textAppearance="@style/Texto.Fuerte"
+        android:textSize="13sp"
+        app:lineHeight="17sp"
+        android:visibility="gone"
+        tools:text="12.5 kg"
+        tools:visibility="visible" />
+</LinearLayout>

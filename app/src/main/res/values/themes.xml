@@ -1,0 +1,144 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.EcoResiduos" parent="Theme.Material3.Light.NoActionBar">
+        <item name="colorPrimary">@color/verde</item>
+        <item name="colorOnPrimary">@color/superficie</item>
+        <item name="colorPrimaryContainer">@color/verde_claro</item>
+        <item name="colorOnPrimaryContainer">@color/verde_oscuro</item>
+        <item name="colorSecondary">@color/verde</item>
+        <item name="colorOnSecondary">@color/superficie</item>
+        <item name="colorSecondaryContainer">@color/verde_claro</item>
+        <item name="colorOnSecondaryContainer">@color/verde_oscuro</item>
+        <item name="colorTertiary">@color/verde</item>
+        <item name="colorError">@color/peligro</item>
+        <item name="android:colorBackground">@color/fondo</item>
+        <item name="colorOnBackground">@color/tinta</item>
+        <item name="colorSurface">@color/superficie</item>
+        <item name="colorOnSurface">@color/tinta</item>
+        <item name="colorOnSurfaceVariant">@color/tinta_suave</item>
+        <item name="colorSurfaceContainerLowest">@color/superficie</item>
+        <item name="colorSurfaceContainerLow">@color/superficie</item>
+        <item name="colorSurfaceContainer">@color/superficie</item>
+        <item name="colorSurfaceContainerHigh">@color/superficie</item>
+        <item name="colorSurfaceContainerHighest">@color/fondo</item>
+        <item name="colorOutline">@color/borde</item>
+        <item name="colorOutlineVariant">@color/linea</item>
+        <item name="fontFamily">@font/lexend</item>
+        <item name="android:fontFamily">@font/lexend</item>
+        <item name="textInputStyle">@style/Campo</item>
+        <item name="materialButtonStyle">@style/Boton</item>
+        <item name="materialButtonOutlinedStyle">@style/Boton.Borde</item>
+        <item name="toolbarStyle">@style/Barra</item>
+        <item name="android:windowLightStatusBar">true</item>
+    </style>
+
+    <style name="Barra" parent="Widget.Material3.Toolbar">
+        <item name="titleTextAppearance">@style/Texto.Barra</item>
+        <item name="android:background">@android:color/transparent</item>
+    </style>
+
+    <style name="Boton" parent="Widget.Material3.Button">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">17sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="iconGravity">textStart</item>
+        <item name="shapeAppearance">@style/Forma.Boton</item>
+    </style>
+
+    <style name="Boton.Borde" parent="Widget.Material3.Button.OutlinedButton">
+        <item name="android:minHeight">56dp</item>
+        <item name="android:textSize">16sp</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="iconGravity">textStart</item>
+        <item name="shapeAppearance">@style/Forma.Boton</item>
+        <item name="strokeColor">@color/borde</item>
+    </style>
+
+    <style name="Boton.Redondo" parent="Widget.Material3.Button.IconButton.Outlined">
+        <item name="android:layout_width">52dp</item>
+        <item name="android:layout_height">52dp</item>
+        <item name="strokeColor">@color/borde</item>
+        <item name="iconTint">@color/boton_redondo</item>
+    </style>
+
+    <style name="Boton.Peligro" parent="Boton.Borde">
+        <item name="android:textColor">@color/peligro</item>
+        <item name="iconTint">@color/peligro</item>
+    </style>
+
+    <style name="Ficha" parent="Widget.Material3.Chip.Filter">
+        <item name="android:textAppearance">@style/Texto</item>
+        <item name="chipMinHeight">40dp</item>
+        <item name="checkedIconVisible">false</item>
+        <item name="chipStrokeColor">@color/ficha_borde</item>
+        <item name="chipBackgroundColor">@color/ficha_fondo</item>
+        <item name="android:textColor">@color/ficha_texto</item>
+    </style>
+
+    <style name="Forma.Boton" parent="">
+        <item name="cornerFamily">rounded</item>
+        <item name="cornerSize">12dp</item>
+    </style>
+
+    <style name="Campo" parent="Widget.Material3.TextInputLayout.OutlinedBox">
+        <item name="boxBackgroundMode">outline</item>
+        <item name="boxBackgroundColor">@color/superficie</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="errorIconDrawable">@null</item>
+    </style>
+
+    <style name="Campo.Lista" parent="Widget.Material3.TextInputLayout.OutlinedBox.ExposedDropdownMenu">
+        <item name="boxBackgroundColor">@color/superficie</item>
+        <item name="boxCornerRadiusTopStart">12dp</item>
+        <item name="boxCornerRadiusTopEnd">12dp</item>
+        <item name="boxCornerRadiusBottomStart">12dp</item>
+        <item name="boxCornerRadiusBottomEnd">12dp</item>
+        <item name="errorIconDrawable">@null</item>
+    </style>
+
+    <style name="Texto" parent="TextAppearance.Material3.BodyLarge">
+        <item name="fontFamily">@font/lexend</item>
+        <item name="android:fontFamily">@font/lexend</item>
+        <item name="android:textColor">@color/tinta</item>
+        <item name="android:letterSpacing">0</item>
+        <item name="android:textSize">16sp</item>
+    </style>
+    <style name="Texto.Cifra">
+        <item name="android:textSize">40sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.02</item>
+    </style>
+    <style name="Texto.Titulo">
+        <item name="android:textSize">28sp</item>
+        <item name="android:textStyle">bold</item>
+        <item name="android:letterSpacing">-0.01</item>
+    </style>
+    <style name="Texto.Barra">
+        <item name="android:textSize">21sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Texto.Seccion">
+        <item name="android:textSize">18sp</item>
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Texto.Fuerte">
+        <item name="android:textStyle">bold</item>
+    </style>
+    <style name="Texto.Suave">
+        <item name="android:textSize">15sp</item>
+        <item name="android:textColor">@color/tinta_suave</item>
+    </style>
+
+    <style name="Separador">
+        <item name="android:layout_width">match_parent</item>
+        <item name="android:layout_height">1dp</item>
+        <item name="android:background">@color/linea</item>
+    </style>
+
+    <declare-styleable name="TachoView">
+        <attr name="tachoColor" format="color" />
+    </declare-styleable>
+</resources>
