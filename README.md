@@ -130,12 +130,6 @@ node --test servidor/
 
 Las de la app recorren las pantallas con una base de datos real en Robolectric, sin emulador. Con `CAPTURAS=/una/carpeta` guardan además una imagen de cada pantalla. No cubren la escritura del archivo PDF, que Robolectric no simula: solo el dibujo de sus páginas.
 
-## Para publicarla en Google Play
-
-- **Permisos:** solo internet, para el envío. No pide ubicación, cámara ni archivos; los reportes se comparten con permiso de lectura para ese archivo.
-- **Seguridad de los datos:** hay que declarar que guarda nombres de trabajadores y que los envía al servidor que configure la empresa.
-- **Falta:** firmar la app con una clave propia, publicar una política de privacidad y agregar inicio de sesión en el servidor.
-
 ## Créditos
 
 Tipografía [Lexend](https://github.com/googlefonts/lexend), con licencia [SIL Open Font License](licencias/Lexend-OFL.txt).
